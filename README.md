@@ -14,3 +14,7 @@ Time spent during this work session: 2 Hours 15 Minutes
 Time spent across entire project: 2 Hours 15 Minutes
 
 ## 24 11 2026
+
+I had to take an extended period to work on other assignments, requiring me to redirect my attention for about a month.
+
+When I resumed work, I began to follow the previously mentioned Youtube tutorial during the session we had with Paul.
