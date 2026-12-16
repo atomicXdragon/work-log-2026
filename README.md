@@ -17,21 +17,28 @@ Time spent across entire project: 2 Hours 15 Minutes
 
 I had to take an extended period to work on other assignments, requiring me to redirect my attention for about a month.
 
-When I resumed work, I began to follow the previously mentioned Youtube tutorial during the session we had with Paul. Work was done in class extensively on the first component, with most of the pinball stage template being created across the duration Paul's lecture while listening to his explanations. I had showed up about 12 minutes late to class, and I worked for an additional half hour after class had ended for a total of approximately 3 hours and 18 minutes.
+When I resumed work, I began to follow the previously mentioned Youtube tutorial during the session we had with Paul. Work was done in class extensively on the first component, with most of the pinball stage template being created across the duration Paul's lecture while listening to his explanations. I had showed up about 12 minutes late to class, and I worked for an additional half hour after class had ended for a total of approximately 3 hours and 18 minutes. The place I left off on was gaining a free 3D asset for a pinball flipper and placing it into the project.
 
-Time spent during this work session: 
-Time spent across entire project: 
+Time spent during this work session: 3 Hours 18 Minutes
+Time spent across entire project: 5 Hours 33 Minutes
 
 ## 01 12 2026
 
+Work was done on the finalisation of the first component. Much time was spent on scripting involving InputActions and HingeJoints. However I had continuous issues with the collisions of the flipper with its mesh, requiring hours of troubleshooting until I eventually understood how layering and tagging functioned in project settings, allowing for me to overlay a child object to the flipper to handle collisions with the ball only. When I had checked the time I left the room, I had been working for 4 hours and 5 minutes straight. 
 
+Time spent during this work session: 4 Hours 5 Minutes
+Time spent across entire project: 9 Hours 38 Minutes
+
+## 08 12 2026
+
+This day was incredibly dense with work. 
 
 Time spent during this work session: 
 Time spent across entire project: 
 
-## 08 12 2026
+## 14 12 2026
 
-
+This day was spent finalising doccumentation. I had previously taken notes on timing, various screenshots and so on to ease this process
 
 Time spent during this work session: 
 Time spent across entire project: 
