@@ -17,4 +17,21 @@ Time spent across entire project: 2 Hours 15 Minutes
 
 I had to take an extended period to work on other assignments, requiring me to redirect my attention for about a month.
 
-When I resumed work, I began to follow the previously mentioned Youtube tutorial during the session we had with Paul.
+When I resumed work, I began to follow the previously mentioned Youtube tutorial during the session we had with Paul. Work was done in class extensively on the first component, with most of the pinball stage template being created across the duration Paul's lecture while listening to his explanations. I had showed up about 12 minutes late to class, and I worked for an additional half hour after class had ended for a total of approximately 3 hours and 18 minutes.
+
+Time spent during this work session: 
+Time spent across entire project: 
+
+## 01 12 2026
+
+
+
+Time spent during this work session: 
+Time spent across entire project: 
+
+## 08 12 2026
+
+
+
+Time spent during this work session: 
+Time spent across entire project: 
